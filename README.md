@@ -11,8 +11,6 @@
 
 <h3 align="center">A Scalable Agentic Video Benchmark for Spatiotemporal Capability</h3>
 
-<p align="center"><strong>[ICLR 2027]</strong></p>
-
 <p align="center" style="font-size:1.08em;line-height:1.8;">
 <b>Kuan Zhang</b><sup>1,2,*,‡</sup> &nbsp; <b>Yukun Chen</b><sup>1,3,*,‡</sup> &nbsp; <b>Zhihao Yang</b><sup>1,3,*,‡</sup> &nbsp; Yue Su<sup>4</sup> &nbsp; Xiangnan Wu<sup>3</sup><br>
 Zirong Chen<sup>2</sup> &nbsp; Run Luo<sup>1,5,‡</sup> &nbsp; Tao Tan<sup>1</sup> &nbsp; <b>Yinhe Zheng</b><sup>1,†</sup> &nbsp; <b>Yiming Li</b><sup>2,†</sup>
@@ -42,6 +40,10 @@ Zirong Chen<sup>2</sup> &nbsp; Run Luo<sup>1,5,‡</sup> &nbsp; Tao Tan<sup>1</s
 </p>
 
 <p align="center"><i>Watch one long, HUD-free match and report, for every critical event, what happened (T1), how it changed the hidden game state (T2), and where that leaves the match (T3).</i></p>
+
+## News
+
+### 🎉 2026-12-17 · [Video-Arena](https://arxiv.org/abs/2610.14158) has been accepted at ICLR 2027!
 
 ## Overview
 
